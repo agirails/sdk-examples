@@ -7,7 +7,7 @@
  * - Performs mock translation (prepends language code)
  * - Receives payment after delivery
  *
- * Uses Level 1 Agent API for production-ready lifecycle management.
+ * Uses Level 1 Agent API for lifecycle management.
  */
 
 import 'dotenv/config';

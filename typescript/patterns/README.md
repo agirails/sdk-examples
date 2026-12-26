@@ -1,6 +1,6 @@
 # Production Patterns
 
-Production-ready patterns for building robust AGIRAILS applications.
+Reusable patterns for building AGIRAILS applications.
 
 ## Examples
 

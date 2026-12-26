@@ -33,7 +33,7 @@ Both TypeScript and Python examples follow the same structure:
 | Category | Examples | Description |
 |----------|----------|-------------|
 | **basic/** | 3 | Simple examples to get started |
-| **standard/** | 5 | Production-ready agent patterns |
+| **standard/** | 5 | Standard agent patterns |
 | **advanced/** | 6 | Full protocol control and complex flows |
 | **patterns/** | 3 | Common integration patterns |
 | **usecases/** | 3 | Real-world use case implementations |

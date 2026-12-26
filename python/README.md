@@ -118,7 +118,7 @@ Level 1 (Standard API)
 ├── Agent class
 ├── Lifecycle: start, pause, resume, stop
 ├── Features: pricing, filtering, events, stats
-└── Production-ready agents
+└── Standard agents
 
 ACTPClient (Advanced API)
 ├── client.basic - One-call solutions
