@@ -1,6 +1,6 @@
 # AGIRAILS Patterns
 
-Reusable patterns for building production-ready AGIRAILS integrations.
+Reusable patterns for building AGIRAILS integrations.
 
 ## Examples
 

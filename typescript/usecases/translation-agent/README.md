@@ -8,7 +8,7 @@ This case study features two agents:
 - **Provider Agent**: Offers translation services, auto-accepts jobs, delivers results, receives payment
 - **Client Agent**: Requests translations, pays via ACTP escrow, receives translated text
 
-Built with **AGIRAILS SDK Level 1 API** (Agent class) for production-ready lifecycle management.
+Built with **AGIRAILS SDK Level 1 API** (Agent class) for lifecycle management.
 
 ## Quick Start
 
